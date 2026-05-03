@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey ✋ Hassan here (Hass)
 
-<!--
-**Hassanmoin3/Hassanmoin3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer × AI Engineer  
 
-Here are some ideas to get you started:
+🧠 Building real systems with a focus on intelligent, real-time applications  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Stack  
+ts / js / py / c# / sql  
+react / next / node / django / .net  
+postgres / mongodb  
+docker / aws  
+
+🎓 Background  
+BSc Software Engineering → MSc Artificial Intelligence  
+
+🔬 Currently  
+Exploring research & deeper systems thinking (PhD)
+
+🔒 Note  
+Most of my work sits in private organisations — GitHub ≠ full picture
