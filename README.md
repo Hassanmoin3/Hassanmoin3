@@ -2,19 +2,12 @@
 
 💻 Full Stack Developer × AI Engineer  
 
-🧠 Building real systems with a focus on intelligent, real-time applications  
+🧠 Building real, intelligent, real-time systems  
 
-🛠️ Stack  
-ts / js / py / c# / sql  
-react / next / node / django / .net  
-postgres / mongodb  
-docker / aws  
+🛠️ Stack: ts / js / py / c# / sql / react / next / node / django / .net / postgres / mongodb / docker / aws 
 
-🎓 Background  
-BSc Software Engineering → MSc Artificial Intelligence  
+🎓 Background: BSc Software Engineering → MSc Artificial Intelligence  
 
-🔬 Currently  
-Exploring research & deeper systems thinking (PhD)
+🔬 Currently: exploring research & deeper systems thinking  
 
-🔒 Note  
-Most of my work sits in private organisations — GitHub ≠ full picture
+🔒 Note: most of my work sits in private organisations — GitHub ≠ full picture
